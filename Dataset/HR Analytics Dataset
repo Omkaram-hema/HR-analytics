@@ -1,0 +1,41 @@
+
+
+## Dataset Overview
+This dataset contains employee-related information used to perform HR Analytics and understand workforce trends, employee performance, job satisfaction, compensation, and employee attrition.
+
+It serves as the primary data source for the HR Analytics Dashboard developed using Power BI and SQL.
+
+## Dataset Purpose
+The objective of this dataset is to analyze employee information and generate meaningful insights that help organizations make data-driven HR decisions.
+
+## Key Areas of Analysis
+- Employee demographics and workforce distribution
+- Employee attrition and retention trends
+- Job satisfaction and employee engagement
+- Salary and compensation analysis
+- Department-wise and job-role analysis
+- Employee performance and experience
+- Overtime and work-life balance analysis
+
+## Tools Used
+- Microsoft Excel
+- SQL Server
+- Power BI
+- DAX
+- Power Query
+
+## Data Preparation
+The dataset is used for:
+- Data inspection and validation
+- Handling missing and duplicate values
+- Data cleaning and transformation
+- Exploratory data analysis
+- KPI development and dashboard creation
+
+## Business Applications
+The dataset helps analyze workforce patterns, identify potential employee attrition factors, evaluate employee satisfaction, and support HR planning and retention strategies.
+
+## Project Integration
+This dataset is used in the HR Analytics Power BI project to build interactive dashboards and generate actionable business insights.
+
+i got this HR analytics data from kaggle 
